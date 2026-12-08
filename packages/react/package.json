@@ -75,8 +75,8 @@
     "react-dom": ">=17.0.0"
   },
   "dependencies": {
-    "@floating-ui/react-dom": "workspace:^",
-    "@floating-ui/utils": "workspace:^",
+    "@floating-ui/react-dom": "^2.1.9",
+    "@floating-ui/utils": "^0.2.12",
     "tabbable": "^6.0.0"
   },
   "devDependencies": {
@@ -90,7 +90,7 @@
     "@types/react-dom": "^18.3.1",
     "@vitejs/plugin-react": "^4.3.4",
     "clsx": "^1.2.1",
-    "config": "workspace:*",
+    "config": "0.0.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-responsive": "^9.0.2",
